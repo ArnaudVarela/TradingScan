@@ -770,7 +770,9 @@ DSGR,Industrials
 DSL,Financials
 DSP,Information Technology
 DSX,Industrials
+DTG,
 DTIL,Health Care
+DTW,
 DUOT,Information Technology
 DV,Communication Services
 DWSN,Energy
@@ -1335,6 +1337,7 @@ JBLU,Industrials
 JBSS,Consumer Staples
 JCAP,Financials
 JELD,Industrials
+JEM,Consumer Discretionary
 JFB,Real Estate
 JILL,Consumer Discretionary
 JJSF,Consumer Staples
@@ -2057,6 +2060,7 @@ PSNY,Consumer Discretionary
 PSNYW,Consumer Discretionary
 PSQL,Information Technology
 PSTL,Real Estate
+PSUS,Financials
 PTA,Financials
 PTCT,Health Care
 PTEN,Energy
