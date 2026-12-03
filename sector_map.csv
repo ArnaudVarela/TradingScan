@@ -259,6 +259,7 @@ AVBP,Health Care
 AVD,Materials
 AVEX,Industrials
 AVIR,Health Care
+AVLN,Health Care
 AVNS,Health Care
 AVNT,Materials
 AVNW,Information Technology
@@ -1420,6 +1421,7 @@ KYIV,Communication Services
 KYN,Financials
 KYTX,Health Care
 KZIA,Health Care
+LAB,Health Care
 LAC,Materials
 LADR,Real Estate
 LAES,Information Technology
@@ -1858,6 +1860,7 @@ OMAB,Industrials
 OMCL,Health Care
 OMDA,Health Care
 OMER,Health Care
+OMH,Communication Services
 ONDS,Information Technology
 ONEN,Utilities
 ONEW,Consumer Discretionary
@@ -2240,6 +2243,7 @@ SBFG,Financials
 SBGI,Communication Services
 SBH,Consumer Discretionary
 SBLK,Industrials
+SBMT,Materials
 SBR,Energy
 SBRA,Real Estate
 SBSI,Financials
@@ -2651,6 +2655,7 @@ VERX,Information Technology
 VET,Energy
 VFC,Consumer Discretionary
 VFF,Consumer Staples
+VGAS,Utilities
 VGM,Financials
 VGNT,Consumer Discretionary
 VGZ,Materials
