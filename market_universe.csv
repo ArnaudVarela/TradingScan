@@ -675,7 +675,7 @@ ZYME,2000164272.0,28.98,Zymeworks Inc. Common Stock
 NWBI,1999369014.0,13.64,Northwest Bancshares Inc. Common Stock
 COHU,1997631991.0,42.19,Cohu Inc. Common Stock
 NOVTU,1995859499.0,52.77,Novanta Inc. Tangible Equity Units
-KRSA,1993572946.0,43.77,Korsana Biosciences Inc. Common Stock
+KRSA,1993572946.0,43.77,Korsana Biosciences Inc. Ordinary Shares
 GLOB,1993168305.0,46.16,Globant S.A. Common Shares
 EFSC,1992908675.0,55.85,Enterprise Financial Services Corporation Common Stock
 IDT,1991749713.0,80.14,IDT Corporation Class B Common Stock
@@ -801,6 +801,7 @@ PRDO,1730493382.0,27.92,Perdoceo Education Corporation Common Stock
 INSP,1728408321.0,59.67,Inspire Medical Systems Inc. Common Stock
 JJSF,1728196656.0,92.66,J & J Snack Foods Corp. Common Stock
 CERT,1724503160.0,11.3,Certara Inc. Common Stock
+PDO,1723578092.0,11.8,PIMCO Dynamic Income Opportunities Fund Common Shares of Ben
 ADAMN,1722111506.0,19.07,Adamas Trust Inc. 8.00% Series D Fixed-to-Floating Rate Cumu
 SFL,1721718848.0,11.2,SFL Corporation Ltd
 UWMC,1720313427.0,1.07,UWM Holdings Corporation Class A Common Stock
@@ -810,7 +811,6 @@ MQ,1713397964.0,16.5,Marqeta Inc. Class A Common Stock
 RUN,1713081480.0,7.08,Sunrun Inc. Common Stock
 RH,1712598897.0,90.45,RH Common Stock
 NN,1711711399.0,10.07,NextNav Inc. Common Stock
-PDO,1710678745.0,11.8,PIMCO Dynamic Income Opportunities Fund Common Shares of Ben
 GABC,1710216786.0,45.51,German American Bancorp Inc. Common Stock
 ARR,1707519407.0,11.51,ARMOUR Residential REIT Inc.
 XRAY,1694213947.0,8.55,DENTSPLY SIRONA Inc. Common Stock
@@ -912,7 +912,7 @@ ECCC,1516563100.0,25.0,Eagle Point Credit Company 6.50% Series C Term Preferred 
 NAT,1514017240.0,7.15,Nordic American Tankers Limited Common Stock
 GEL,1512402185.0,12.38,Genesis Energy L.P. Common Units
 CXM,1512163334.0,6.5,Sprinklr Inc. Class A Common Stock
-BDJ,1511322775.0,8.54,Blackrock Enhanced Equity Dividend Trust
+BDJ,1510791066.0,8.54,Blackrock Enhanced Equity Dividend Trust
 SCL,1510718223.0,66.45,Stepan Company Common Stock
 REAL,1510274805.0,12.11,The RealReal Inc. Common Stock
 HLIO,1505280872.0,46.09,Helios Technologies Inc. Common Stock
@@ -1308,7 +1308,6 @@ SNDX,916091552.0,10.18,Syndax Pharmaceuticals Inc. Common Stock
 ORIC,915637370.0,8.81,Oric Pharmaceuticals Inc. Common Stock
 RNP,914961253.0,18.62,Cohen & Steers REIT and Preferred and Income Fund Inc. Commo
 GHM,913566127.0,77.83,Graham Corporation Common Stock
-ASA,910290570.0,47.19,ASA  Gold and Precious Metals Limited
 TASK,909978196.0,9.92,TaskUs Inc. Class A Common Stock
 OPY,908631520.0,84.83,Oppenheimer Holdings Inc. Class A Common Stock (DE)
 PSF,908573232.0,18.49,Cohen & Steers Select Preferred and Income Fund Inc. Common 
@@ -1372,6 +1371,7 @@ EVC,851821055.0,9.23,Entravision Communications Corporation Common Stock
 FET,850528540.0,74.14,Forum Energy Technologies Inc. Common Stock
 AIP,848480192.0,17.06,Arteris Inc. Common Stock
 BBDC,843413951.0,8.05,Barings BDC Inc. Common Stock
+ASA,843193846.0,47.19,ASA  Gold and Precious Metals Limited
 RERE,843073910.0,3.85,ATRenew Inc. American Depositary Shares (every three of whic
 MAX,842895105.0,14.24,MediaAlpha Inc. Class A Common Stock
 ASTE,842002913.0,36.54,Astec Industries Inc. Common Stock
@@ -2017,7 +2017,6 @@ WDH,359301953.0,1.0,Waterdrop Inc. American Depositary Shares (each representing
 HVT,359277143.0,23.04,Haverty Furniture Companies Inc. Common Stock
 AUXX,359060744.0,3.52,Gold X2 Mining Inc. Common Shares
 NWFL,358676101.0,32.86,Norwood Financial Corp. Common Stock
-VWAV,358668000.0,1.62,VisionWave Holdings Inc. Common Stock
 ABTC,358649857.0,4.92,American Bitcoin Corp. Class A Common Stock
 HIVE,358557305.0,1.29,HIVE Digital Technologies Ltd. Common Shares
 ERII,358388143.0,7.06,Energy Recovery Inc. Common Stock

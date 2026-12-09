@@ -1,21 +1,19 @@
 ticker,level,price,mcap_usd,score,setup,dd_from_hi_pct,base_range_pct,vol_growth_pct,dist_resist_pct,resistance,stop_ref,sector
-PERI,strict,11.24,368777662.0,74.4,Squeeze / VCP prêt à casser,65.9,34.1,83.0,1.9,11.46,10.12,Communication Services
-BMBL,strict,6.0,929148090.0,78.2,Squeeze / VCP prêt à casser,62.3,60.0,70.0,0.7,6.04,5.4,Communication Services
-CHA,strict,13.25,2470385072.0,62.5,Cup & Handle probable,60.3,40.3,39.0,3.4,13.72,11.93,Consumer Discretionary
-NGEN,strict,2.23,245903501.0,45.0,Setup en formation,64.6,50.2,35.0,7.1,2.4,2.01,Health Care
-NABL,strict,5.68,986978508.0,63.7,Cup & Handle probable,63.3,52.4,21.0,3.6,5.89,5.11,Information Technology
-GPK,strict,11.31,3399113705.0,60.4,Setup en formation,60.9,35.6,18.0,7.1,12.18,10.18,Consumer Discretionary
-WING,strict,158.61,4214337059.0,48.6,Setup en formation,62.9,52.5,15.0,11.3,178.84,142.75,Consumer Discretionary
-ALEC,relax,3.29,489805573.0,50.6,Étendu (déjà parti),63.0,65.3,291.0,6.5,3.52,2.96,Health Care
-SBC,relax,6.62,674675946.0,69.4,En base (loin du pivot),81.9,69.0,188.0,10.4,7.39,5.96,Industrials
-ESRT,relax,5.24,821866384.0,56.5,Setup en formation,53.0,37.4,132.0,11.1,5.89,4.72,Real Estate
-CBIO,relax,23.88,879425944.0,27.7,Étendu (déjà parti),93.2,63.9,84.0,11.7,27.03,21.49,Health Care
-AEYE,relax,13.89,164645809.0,73.0,Setup en formation,60.1,69.9,58.0,8.9,15.24,12.5,Information Technology
-ENOV,relax,28.19,1631609114.0,70.5,Squeeze / VCP prêt à casser,56.7,53.1,51.0,11.0,31.67,25.37,Health Care
-BGS,relax,4.1,325780208.0,42.5,Setup en formation,51.9,55.4,22.0,3.8,4.26,3.69,Consumer Staples
-ONT,relax,24.8,878041679.0,69.7,Squeeze / VCP prêt à casser,50.4,52.3,21.0,1.7,25.24,22.32,Industrials
-ENGN,relax,2.18,133362469.0,43.8,Setup en formation,88.2,48.6,21.0,13.1,2.51,1.96,Health Care
-PTLO,relax,6.45,438862372.0,65.9,En base (loin du pivot),61.9,61.1,17.0,10.8,7.23,5.8,Consumer Discretionary
-WGO,relax,30.87,853433572.0,50.5,Setup en formation,54.7,42.7,11.0,12.1,35.12,27.78,Consumer Discretionary
-SLVM,relax,36.17,1410633245.0,35.0,Setup en formation,60.1,30.1,7.0,12.4,41.28,32.55,Materials
-BLMN,relax,11.42,944133869.0,72.5,Cup & Handle probable,58.2,49.0,6.0,9.6,12.63,10.28,Consumer Discretionary
+PERI,strict,11.31,368777662.0,77.2,Squeeze / VCP prêt à casser,65.7,33.2,84.0,1.3,11.46,10.18,Communication Services
+BMBL,strict,6.0,929148090.0,78.0,Squeeze / VCP prêt à casser,62.3,60.0,70.0,0.7,6.04,5.4,Communication Services
+CHA,strict,12.92,2470385072.0,77.9,Cup & Handle probable,61.3,41.3,36.0,5.8,13.72,11.63,Consumer Discretionary
+NGEN,strict,2.3,245903501.0,41.8,Setup en formation,63.5,48.7,36.0,4.2,2.4,2.07,Health Care
+GPK,strict,11.47,3399113705.0,65.0,Cup & Handle probable,60.4,35.1,18.0,5.8,12.18,10.32,Consumer Discretionary
+NABL,strict,5.59,986978508.0,72.3,Cup & Handle probable,63.9,53.2,17.0,5.2,5.89,5.03,Information Technology
+ALEC,relax,3.29,489805573.0,54.9,Étendu (déjà parti),63.0,65.3,298.0,6.5,3.52,2.96,Health Care
+SBC,relax,6.56,674675946.0,70.9,En base (loin du pivot),82.0,69.7,187.0,11.2,7.39,5.9,Industrials
+ESRT,relax,5.19,821866384.0,54.1,Setup en formation,53.4,37.8,128.0,11.9,5.89,4.67,Real Estate
+ENOV,relax,28.26,1631609114.0,75.7,Squeeze / VCP prêt à casser,56.5,53.0,44.0,10.8,31.67,25.43,Health Care
+CRTO,relax,22.36,1101419145.0,42.7,Cup & Handle probable,55.2,50.7,24.0,11.6,25.29,20.12,Communication Services
+BGS,relax,4.02,325780208.0,49.1,Setup en formation,52.9,57.5,22.0,6.5,4.3,3.62,Consumer Staples
+WING,relax,155.75,4214337059.0,41.7,Setup en formation,63.6,53.4,15.0,12.9,178.84,140.18,Consumer Discretionary
+ARVN,relax,8.35,547454650.0,39.0,Momentum en formation,84.3,40.8,14.0,14.3,9.74,7.52,Health Care
+WGO,relax,30.0,853433572.0,40.0,Setup en formation,56.0,43.9,11.0,14.6,35.12,27.0,Consumer Discretionary
+SGMT,relax,10.06,718317682.0,61.1,En base (loin du pivot),51.4,51.8,9.0,12.1,11.45,9.05,Health Care
+SLVM,relax,35.45,1410633245.0,29.9,Setup en formation,60.9,30.7,7.0,14.1,41.28,31.91,Materials
+BLMN,relax,11.0,944133869.0,68.3,Setup en formation,59.8,49.7,6.0,12.9,12.63,9.9,Consumer Discretionary
