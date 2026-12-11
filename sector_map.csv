@@ -30,6 +30,7 @@ ACHC,Health Care
 ACHR,Industrials
 ACHV,Health Care
 ACIC,Financials
+ACIU,Health Care
 ACIW,Information Technology
 ACLS,Information Technology
 ACMR,Information Technology
@@ -79,6 +80,7 @@ AGO,Financials
 AGPU,Information Technology
 AGRO,Consumer Staples
 AGX,Industrials
+AGXI,Industrials
 AGYS,Information Technology
 AHCO,Health Care
 AHRT,Real Estate
@@ -211,6 +213,7 @@ ARVN,Health Care
 ARX,Financials
 ASA,Financials
 ASAN,Information Technology
+ASB,Financials
 ASBA,
 ASC,Industrials
 ASH,Materials
@@ -351,6 +354,7 @@ BILI,Communication Services
 BILL,Information Technology
 BIOA,Health Care
 BIPC,Utilities
+BIRK,Consumer Discretionary
 BIYA,Information Technology
 BJRI,Consumer Discretionary
 BKD,Health Care
@@ -879,6 +883,7 @@ ETON,Health Care
 ETOR,Financials
 ETV,Financials
 ETW,Financials
+ETX,Financials
 EU,Energy
 EVC,Communication Services
 EVCM,Information Technology
@@ -1144,6 +1149,7 @@ HAFC,Financials
 HAFN,Industrials
 HAPN,Financials
 HASI,Financials
+HAWK,Industrials
 HAYW,Industrials
 HBB,Consumer Discretionary
 HBCP,Financials
@@ -1244,6 +1250,7 @@ IBCP,Financials
 IBEX,Information Technology
 IBOC,Financials
 IBP,Consumer Discretionary
+IBRX,Health Care
 IBTA,Information Technology
 ICFI,Industrials
 ICHR,Information Technology
@@ -1529,6 +1536,7 @@ LYTS,Information Technology
 LZ,Industrials
 LZB,Consumer Discretionary
 LZM,Materials
+M,Consumer Discretionary
 MAGN,Consumer Staples
 MAIN,Financials
 MAKO,Materials
@@ -1584,6 +1592,7 @@ MGEE,Utilities
 MGNI,Communication Services
 MGNX,Health Care
 MGPI,Consumer Staples
+MGR,
 MGRC,Industrials
 MGRE,
 MGRT,Information Technology
@@ -1624,6 +1633,7 @@ MNSO,Consumer Discretionary
 MNTK,Materials
 MNTN,Information Technology
 MNTS,Industrials
+MOBI,Health Care
 MOD,Industrials
 MOMO,Communication Services
 MOV,Consumer Discretionary
@@ -1840,6 +1850,7 @@ OCSL,Financials
 OCUL,Health Care
 ODC,Materials
 ODD,Consumer Staples
+ODTX,Health Care
 ODV,Materials
 OEC,Materials
 OESX,Industrials
@@ -1889,6 +1900,7 @@ OPTT,Industrials
 OPTU,Communication Services
 OPTX,Information Technology
 OPY,Financials
+ORA,Utilities
 ORBS,Consumer Discretionary
 ORC,Real Estate
 ORGO,Health Care
@@ -1934,6 +1946,7 @@ PANL,Industrials
 PAR,Information Technology
 PARK,Health Care
 PARR,Energy
+PATH,Information Technology
 PATK,Consumer Discretionary
 PAX,Financials
 PAY,Information Technology
@@ -2426,6 +2439,7 @@ STVN,Health Care
 STWD,Real Estate
 STXS,Health Care
 SUIG,Financials
+SUJA,Consumer Staples
 SUNC,Energy
 SUNS,Real Estate
 SUPN,Health Care
@@ -2829,6 +2843,7 @@ YORW,Utilities
 YRD,Financials
 YSS,Industrials
 YSWY,Consumer Staples
+YSXT,Industrials
 ZBIO,Health Care
 ZD,Communication Services
 ZENA,Information Technology
