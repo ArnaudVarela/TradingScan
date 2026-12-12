@@ -347,6 +347,7 @@ BHE,Information Technology
 BHF,Financials
 BHFAN,Financials
 BHFAO,Financials
+BHFAP,Financials
 BHR,Real Estate
 BHRB,Financials
 BHVN,Health Care
@@ -409,6 +410,7 @@ BRCC,Consumer Staples
 BRR,Financials
 BRSL,Consumer Discretionary
 BRSP,Real Estate
+BRT,Real Estate
 BRUN,Information Technology
 BRZE,Information Technology
 BSET,Consumer Discretionary
@@ -1241,6 +1243,7 @@ HWKN,Materials
 HY,Industrials
 HYLN,Consumer Discretionary
 HYMC,Materials
+HYNE,Financials
 HYPR,Health Care
 HZO,Consumer Discretionary
 IA,Industrials
@@ -1510,6 +1513,7 @@ LQDT,Consumer Discretionary
 LRMR,Health Care
 LRN,Consumer Staples
 LSAK,Information Technology
+LSBK,Financials
 LSPD,Information Technology
 LSTR,Industrials
 LTBR,Industrials
@@ -1598,6 +1602,7 @@ MGRE,
 MGRT,Information Technology
 MGTX,Health Care
 MGY,Energy
+MGYR,Financials
 MH,Consumer Staples
 MHD,Financials
 MHO,Consumer Discretionary
@@ -1709,6 +1714,7 @@ NBP,Health Care
 NBR,Energy
 NBTB,Financials
 NBTX,Health Care
+NC,Energy
 NCDL,Financials
 NCMI,Communication Services
 NCNO,Information Technology
@@ -2366,6 +2372,7 @@ SMBK,Financials
 SMC,Energy
 SMG,Materials
 SMHI,Industrials
+SMID,Materials
 SMJF,Consumer Discretionary
 SMP,Consumer Discretionary
 SMPL,Consumer Staples
@@ -2552,6 +2559,7 @@ TPB,Consumer Staples
 TPC,Industrials
 TPVG,Financials
 TR,Consumer Staples
+TRAK,Information Technology
 TRAX,Health Care
 TRC,Industrials
 TRDA,Health Care
