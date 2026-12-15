@@ -249,6 +249,7 @@ ATRC,Health Care
 ATRO,Industrials
 ATS,Industrials
 AUB,Financials
+AUC,Financials
 AUDC,Information Technology
 AUGO,Materials
 AUNA,Health Care
@@ -1327,6 +1328,7 @@ IQI,Financials
 IQMX,Information Technology
 IRD,Health Care
 IRDM,Communication Services
+IREN,Financials
 IRLA,Health Care
 IRMD,Health Care
 IRON,Health Care
@@ -1923,6 +1925,7 @@ OSPN,Information Technology
 OSS,Information Technology
 OSUR,Health Care
 OSW,Consumer Discretionary
+OTEX,Information Technology
 OTF,Financials
 OTLK,Health Care
 OTLY,Consumer Staples
