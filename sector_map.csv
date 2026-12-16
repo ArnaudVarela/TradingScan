@@ -29,6 +29,7 @@ ACH,Health Care
 ACHC,Health Care
 ACHR,Industrials
 ACHV,Health Care
+ACI,Consumer Staples
 ACIC,Financials
 ACIU,Health Care
 ACIW,Information Technology
@@ -242,6 +243,7 @@ ATHS,
 ATKR,Industrials
 ATLC,Financials
 ATLO,Financials
+ATMP,
 ATMU,Consumer Discretionary
 ATNI,Communication Services
 ATOM,Information Technology
@@ -1042,6 +1044,7 @@ GASS,Industrials
 GAU,Materials
 GAUZ,Information Technology
 GBAB,Financials
+GBCI,Financials
 GBDC,Financials
 GBFH,Financials
 GBTG,Consumer Discretionary
@@ -1200,6 +1203,7 @@ HNVR,Financials
 HODO,
 HOFT,Consumer Discretionary
 HOG,Consumer Discretionary
+HOMB,Financials
 HOPE,Financials
 HOS,Industrials
 HOST,Information Technology
@@ -1256,6 +1260,7 @@ IBOC,Financials
 IBP,Consumer Discretionary
 IBRX,Health Care
 IBTA,Information Technology
+IBTG,
 ICFI,Industrials
 ICHR,Information Technology
 ICUI,Health Care
@@ -1667,6 +1672,7 @@ MSEX,Utilities
 MSGE,Communication Services
 MSIF,Financials
 MTA,Materials
+MTG,Financials
 MTH,Consumer Discretionary
 MTLS,Information Technology
 MTN,Consumer Discretionary
@@ -1718,6 +1724,7 @@ NBTB,Financials
 NBTX,Health Care
 NC,Energy
 NCDL,Financials
+NCIQ,
 NCMI,Communication Services
 NCNO,Information Technology
 NCSM,Energy
