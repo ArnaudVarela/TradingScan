@@ -933,6 +933,7 @@ FCEL,Industrials
 FCF,Financials
 FCN,Industrials
 FCNCN,
+FCNCO,Financials
 FCPT,Real Estate
 FDBC,Financials
 FDMT,Health Care
@@ -1004,6 +1005,7 @@ FRPH,Real Estate
 FRPT,Consumer Staples
 FRSH,Information Technology
 FRST,Financials
+FRVO,Utilities
 FSBC,Financials
 FSBW,Financials
 FSCO,Financials
@@ -1097,6 +1099,7 @@ GLUE,Health Care
 GLXY,Financials
 GMAB,Health Care
 GMM,Information Technology
+GMRS,Health Care
 GMTL,Materials
 GNE,Utilities
 GNK,Industrials
@@ -1615,6 +1618,7 @@ MHD,Financials
 MHO,Consumer Discretionary
 MIAX,Financials
 MIDD,Industrials
+MIN,Financials
 MIR,Industrials
 MIST,Health Care
 MITK,Information Technology
@@ -2418,6 +2422,7 @@ SPRY,Health Care
 SPSC,Information Technology
 SPT,Information Technology
 SPTX,Health Care
+SPWH,Consumer Discretionary
 SR,Utilities
 SRAD,Information Technology
 SRCE,Financials
@@ -2577,6 +2582,7 @@ TREE,Financials
 TREX,Industrials
 TRIN,Financials
 TRIP,Consumer Discretionary
+TRLN,Health Care
 TRLV,Health Care
 TRMD,Energy
 TRMK,Financials

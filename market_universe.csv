@@ -328,8 +328,8 @@ AYA,3227091978.0,22.38,Aya Gold & Silver Inc. Common Shares
 BHC,3218693758.0,8.6,Bausch Health Companies Inc. Common Stock
 ALRM,3217132568.0,65.59,Alarm.com Holdings Inc. Common Stock
 CELC,3215808514.0,65.46,Celcuity Inc. Common Stock
-POST,3208459497.0,74.61,Post Holdings Inc. Common Stock
 GRDN,3205074762.0,50.59,Guardian Pharmacy Services Inc. Class A Common Stock
+POST,3203824586.0,74.61,Post Holdings Inc. Common Stock
 OLED,3197140748.0,71.01,Universal Display Corporation Common Stock
 UNMA,3195076382.0,18.76,Unum Group 6.250% Junior Subordinated Notes due 2058
 INDB,3186056088.0,68.75,Independent Bank Corp. Common Stock
@@ -580,12 +580,12 @@ IVT,2344811420.0,30.07,InvenTrust Properties Corp. Common Stock
 MFICL,2333057068.0,25.0,MidCap Financial Investment Corporation 8.00% Notes due 2028
 KSS,2333040134.0,21.02,Kohl's Corporation Common Stock
 BKD,2328545205.0,9.73,Brookdale Senior Living Inc. Common Stock
+DGII,2327093479.0,60.79,Digi International Inc. Common Stock
 DXPE,2324289333.0,149.79,DXP Enterprises Inc. Common Stock
 WLYB,2322749216.0,46.12,John Wiley & Sons Inc. Common Stock
 SLS,2318897843.0,11.38,SELLAS Life Sciences Group Inc. Common Stock
 HSAI,2317847612.0,14.75,Hesai Group American Depositary Share
 RCUS,2315369073.0,16.08,Arcus Biosciences Inc. Common Stock
-DGII,2314183264.0,60.79,Digi International Inc. Common Stock
 TOWN,2310898710.0,30.97,TowneBank Common Stock
 LCII,2310133367.0,95.02,LCI Industries
 HG,2302506952.0,34.77,Hamilton Insurance Group Ltd. Class B Common Shares
@@ -667,6 +667,7 @@ BGR,2048029460.0,15.11,BlackRock Energy and Resources Trust
 KC,2046191653.0,6.83,Kingsoft Cloud Holdings Limited American Depositary Shares
 PPTA,2041596145.0,16.32,Perpetua Resources Corp. Common Shares
 CRCT,2040261896.0,9.79,Cricut Inc. Class A Common Stock
+TRLN,2034964000.0,31.0,Treeline Biosciences Inc. Common Stock
 ATEX,2032287459.0,103.31,Anterix Inc. Common Stock
 ECPG,2031547154.0,97.36,Encore Capital Group Inc Common Stock
 ERO,2030521217.0,19.16,Ero Copper Corp. Common Shares
@@ -922,6 +923,7 @@ INVX,1481380096.0,21.13,Innovex International Inc. Common Stock
 SVV,1477789797.0,9.62,Savers Value Village Inc. Common Stock
 IMCR,1476536912.0,28.57,Immunocore Holdings plc American Depositary Shares
 PRGS,1475967073.0,36.11,Progress Software Corporation Common Stock (DE)
+KMTS,1475246630.0,24.51,Kestra Medical Technologies Ltd. Common Stock
 BY,1473937739.0,33.11,Byline Bancorp Inc. Common Stock
 CBL,1473090964.0,47.61,CBL & Associates Properties Inc. Common Stock
 FRA,1469773213.0,9.88,Blackrock Floating Rate Income Strategies Fund Inc  Common S
@@ -931,13 +933,11 @@ GPCR,1467602278.0,20.5,Structure Therapeutics Inc. American Depositary Shares
 WWB,1465142650.0,24.59,Windward Bio Group AG Common Shares
 HLIO,1463149990.0,44.8,Helios Technologies Inc. Common Stock
 REAL,1461636723.0,11.72,The RealReal Inc. Common Stock
-KMTS,1459859595.0,24.51,Kestra Medical Technologies Ltd. Common Stock
 RDW,1458778612.0,5.83,Redwire Corporation Common Stock
 EZPW,1457636250.0,23.76,EZCORP Inc. Class A Non Voting Common Stock
 MQY,1456384591.0,9.79,Blackrock MuniYield Quality Fund Inc. Common Stock
 WERN,1455945462.0,24.27,Werner Enterprises Inc. Common Stock
 CRAI,1450579199.0,231.09,CRA International Inc. Common Stock
-IBTG,1446064393.0,22.86,iShares iBonds Dec 2026 Term Treasury ETF
 BKT,1445971218.0,9.72,BlackRock Income Trust Inc. (The)
 LMRI,1445689724.0,15.04,Lumexa Imaging Holdings Inc. Common Stock
 GEL,1443351096.0,11.81,Genesis Energy L.P. Common Units
@@ -1190,12 +1190,12 @@ JCAP,1069325668.0,18.61,Jefferson Capital Inc. Common Stock
 IRMD,1068961709.0,83.59,iRadimed Corporation Common Stock
 RH,1067489030.0,56.38,RH Common Stock
 NSSC,1062680263.0,29.71,NAPCO Security Technologies Inc. Common Stock
+ASST,1061220058.0,8.23,Strive Inc. Class A Common Stock
 HTFC,1058537489.0,24.88,Horizon Technology Finance Corporation 6.25% Notes due 2027
 GLIBK,1054688991.0,26.43,Liberty Capital Corporation Series C GCI Group Common Stock
 SWIM,1053867602.0,8.95,Latham Group Inc. Common Stock
 ACEL,1053650305.0,13.13,Accel Entertainment Inc. 
 TK,1052623593.0,12.13,Teekay Corporation Ltd. Common Stock
-ASST,1052237885.0,8.23,Strive Inc. Class A Common Stock
 RDVT,1050867939.0,65.47,Red Violet Inc. Common Stock 
 SPTX,1047325211.0,19.57,Seaport Therapeutics Inc. Common Stock
 VTOL,1046764575.0,35.98,Bristow Group Inc. Common Stock
@@ -1885,7 +1885,6 @@ CZNC,429018384.0,23.9,Citizens & Northern Corp Common Stock
 PBAM,428668332.0,74.81,Private Bancorp of America Inc. Common Stock
 VCV,428620199.0,8.95,Invesco California Value Municipal Income Trust Common Stock
 XMAX,428179132.0,6.6,XMAX Inc. Common Stock
-EMBC,428063270.0,7.55,Embecta Corp. Common Stock
 ISOU,427082480.0,6.54,IsoEnergy Ltd. Common Shares
 RMIX,427025740.0,5.67,Suncrete Inc. Class A Common Stock
 TRC,424978457.0,15.72,Tejon Ranch Co Common Stock
@@ -1900,6 +1899,7 @@ ADAM,420820116.0,4.66,Adamas Trust Inc. Common Stock
 GOOD,420702159.0,8.66,Gladstone Commercial Corporation Real Estate Investment Trus
 RLGT,420467635.0,8.95,Radiant Logistics Inc. Common Stock
 DIN,420429235.0,34.2,Dine Brands Global Inc. Common Stock
+EMBC,420046335.0,7.55,Embecta Corp. Common Stock
 FBIOP,419754175.0,12.44,Fortress Biotech Inc. 9.375% Series A Cumulative Redeemable 
 HBCP,419450258.0,53.92,Home Bancorp Inc. Common Stock
 FMAO,419432110.0,30.48,Farmers & Merchants Bancorp Inc. Common Stock
@@ -2091,8 +2091,8 @@ PKBK,326376998.0,27.71,Parke Bancorp Inc. Common Stock
 ELRY,325411735.0,3.3,Elroy Air Inc. Common Stock
 PRLD,325086904.0,4.06,Prelude Therapeutics Incorporated Common Stock
 PPT,324959779.0,3.27,Franklin Premier Income Trust Shares of Beneficial Interest
-APXC,324864714.0,3.24,Apex Critical Metals Corp. American Depositary Shares
 GOGO,324852150.0,2.4,Gogo Inc. Common Stock
+APXC,324054714.0,3.24,Apex Critical Metals Corp. American Depositary Shares
 CVEO,323647055.0,31.31,Civeo Corporation (Canada) Common Shares
 AFRI,323296142.0,11.99,Forafric Global PLC Ordinary Shares
 PMO,323164702.0,9.51,Franklin Municipal Opportunities Trust Shares of Beneficial 
@@ -2118,12 +2118,12 @@ TSBK,313392539.0,40.52,Timberland Bancorp Inc. Common Stock
 HOV,313192220.0,52.55,Hovnanian Enterprises Inc. Class A Common Stock
 RYAM,312854462.0,4.62,Rayonier Advanced Materials Inc. Common Stock
 SOHU,312361629.0,11.98,Sohu.com Limited American Depositary Shares
-KDK,312247913.0,1.53,Kodiak AI Inc. Common Stock 
 AGEN,312200919.0,6.9,Agenus Inc. Common Stock
 HCKT,311667324.0,12.56,Hackett Group Inc (The). Common Stock
 OFSSH,311237352.0,23.23,OFS Capital Corporation 4.95% Notes due 2028
 TWIN,311132802.0,21.4,Twin Disc Incorporated Common Stock
 TE,310677557.0,1.01,T1 Energy Inc. Common Stock
+KDK,310000335.0,1.53,Kodiak AI Inc. Common Stock 
 CHSCP,309009036.0,25.18,CHS Inc. 8%  Cumulative Redeemable Preferred Stock
 CFFI,308826213.0,95.03,C&F Financial Corporation Common Stock
 GFUZ,308211297.0,4.85,General Fusion Group Ltd. Common Shares
@@ -2247,10 +2247,10 @@ INO,258483500.0,1.38,Inovio Pharmaceuticals Inc. Common Stock
 OFIX,258417138.0,6.34,Orthofix Medical Inc. Common Stock (DE)
 ALCO,258415864.0,34.82,Alico Inc. Common Stock
 GENC,258415286.0,17.63,Gencor Industries Inc. Common Stock
+IMMR,257596684.0,7.73,Immersion Corporation Common Stock
 ENHA,257199760.0,6.48,Enhanced Group Inc. Class A Common Stock
 CHSCM,257098463.0,20.95,CHS Inc Class B Reset Rate Cumulative Redeemable Preferred S
 LCNB,256874884.0,18.02,LCNB Corporation Common Stock
-IMMR,256682697.0,7.73,Immersion Corporation Common Stock
 ISBA,255927455.0,33.45,Isabella Bank Corporation Common stock
 ROMA,255532010.0,4.29,Roma Green Finance Limited Class A Ordinary Shares
 EDIT,255432283.0,1.66,Editas Medicine Inc. Common Stock
@@ -2382,7 +2382,7 @@ SGC,213326816.0,13.42,Superior Group of Companies Inc. Common Stock
 AUDC,213202661.0,8.67,AudioCodes Ltd. Common Stock
 MSC,212823276.0,1.01,Studio City International Holdings Limited American deposita
 FTF,212734294.0,5.26,Franklin Limited Duration Income Trust Common Shares of Bene
-PLAY,211073703.0,6.06,Dave & Buster's Entertainment Inc. Common Stock
+PLAY,211379430.0,6.06,Dave & Buster's Entertainment Inc. Common Stock
 RNTZ,210865364.0,3.54,Rantizo Class A Ordinary Shares
 FISN,209718133.0,3.56,Deep Fission Inc. Common Stock
 VRRM,209012847.0,1.38,Verra Mobility Corporation Class A Common Stock
@@ -2507,6 +2507,7 @@ LTRX,167590826.0,3.57,Lantronix Inc. Common Stock
 MRBK,167062257.0,13.99,Meridian Corporation Common Stock
 CLAR,165979152.0,4.33,Clarus Corporation Common Stock
 FOA,165675572.0,9.57,Finance of America Companies Inc. Class A Common Stock
+OSS,165271921.0,5.98,One Stop Systems Inc. Common Stock
 SANG,164940043.0,4.92,Sangoma Technologies Corporation Common Shares
 SERV,163905062.0,1.86,Serve Robotics Inc. Common Stock
 DBI,163830889.0,3.2,Designer Brands Inc. Class A Common Stock
@@ -2542,7 +2543,6 @@ INGN,156532534.0,6.02,Inogen Inc Common Stock
 TARA,156388692.0,2.54,Protara Therapeutics Inc.  Common Stock
 CXDO,155530231.0,4.66,Crexendo Inc. Common Stock
 BOOM,155289574.0,7.56,DMC Global Inc. Common Stock
-IGC,155205603.0,1.33,IGC Pharma Inc. Common Stock
 KRRO,153178209.0,11.16,Korro Bio Inc. Common Stock
 MINE,152670514.0,1.85,Mayfair Gold Corp. Common Shares
 FNWD,151833781.0,35.06,Finward Bancorp Common Stock
@@ -2555,7 +2555,6 @@ STIM,150023774.0,1.55,Neuronetics Inc. Common Stock
 TOYO,149943507.0,3.51,TOYO Co. Ltd Ordinary Shares
 EPSN,149904706.0,4.95,Epsilon Energy Ltd. Common Share
 NKLR,149807506.0,1.35,Terra Innovatum Global N.V. Ordinary shares
-OSS,149723921.0,5.98,One Stop Systems Inc. Common Stock
 CHCI,149310322.0,14.52,Comstock Holding Companies Inc. Class A Common Stock
 PIM,149252580.0,2.97,Franklin Master Intermediate Income Trust Shares of Benefici
 ECC,149229809.0,2.46,Eagle Point Credit Company Common Share of Beneficial Intere
@@ -2607,13 +2606,13 @@ ICG,137692508.0,1.14,Intchains Group Limited American Depositary Shares
 OPRX,137641671.0,7.28,OptimizeRx Corporation Common Stock
 HUCK,137345590.0,2.92,Huckleberry.ai Inc. Class B Common Stock
 HNVR,137305617.0,19.66,Hanover Bancorp Inc. Common Stock
+ESOA,137158196.0,7.22,Energy Services of America Corporation Common Stock
 ABLV,136947648.0,2.48,Able View Global Inc. Class B Ordinary Shares
 CYPH,136149492.0,9.13,Cypherpunk Technologies Inc. Common Stock
 LUNG,136095828.0,3.12,Pulmonx Corporation Common Stock
 ONL,135481196.0,2.38,Orion Properties Inc. Common Stock
 WSBK,134968860.0,14.52,Winchester Bancorp Inc. Common Stock
 FATE,134941318.0,1.11,Fate Therapeutics Inc. Common Stock
-ESOA,134719287.0,7.22,Energy Services of America Corporation Common Stock
 FF,134441070.0,3.06,FutureFuel Corp.  Common shares
 VANI,134306535.0,1.41,Vivani Medical Inc. Common Stock (DE)
 GNT,133946933.0,7.25,GAMCO Natural Resources Gold & Income Trust
@@ -2656,7 +2655,7 @@ VLN,124771850.0,1.19,Valens Semiconductor Ltd. Ordinary Shares
 FHTX,124722312.0,2.08,Foghorn Therapeutics Inc. Common Stock
 LTBR,123852092.0,3.19,Lightbridge Corporation Common Stock
 SAMG,123335254.0,10.41,Silvercrest Asset Management Group Inc. Class A Common Stock
-USAU,123138539.0,7.45,U.S. Gold Corp. Common Stock
+USAU,123216146.0,7.45,U.S. Gold Corp. Common Stock
 GDEV,122515801.0,6.75,GDEV Inc. Ordinary Shares
 ARQ,121962634.0,2.76,Arq Inc. Common Stock
 OEC,121806416.0,2.15,Orion S.A. Common Shares
