@@ -348,6 +348,7 @@ BHB,Financials
 BHC,Health Care
 BHE,Information Technology
 BHF,Financials
+BHFAL,
 BHFAN,Financials
 BHFAO,Financials
 BHFAP,Financials
@@ -449,6 +450,7 @@ BWMN,Industrials
 BWMX,Consumer Discretionary
 BXBL,Consumer Discretionary
 BXC,Industrials
+BXDC,Real Estate
 BXMT,Real Estate
 BY,Financials
 BYD,Consumer Discretionary
@@ -870,6 +872,7 @@ EQPT,Industrials
 ERAS,Health Care
 ERII,Industrials
 ERO,Materials
+EROK,Energy
 ESAB,Industrials
 ESCA,Consumer Discretionary
 ESEA,Industrials
@@ -2244,6 +2247,7 @@ RRR,Consumer Discretionary
 RSI,Consumer Discretionary
 RSKD,Information Technology
 RSSS,Information Technology
+RSVR,Communication Services
 RTB,Information Technology
 RUM,Communication Services
 RUN,Information Technology
