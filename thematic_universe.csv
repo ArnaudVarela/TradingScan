@@ -16,6 +16,7 @@ RDW,defense|espace|new_tech,3,True
 SMCI,gestion_thermique|ia|semiconducteurs,3,True
 VRT,equipement_electrique|gestion_thermique|ia,3,True
 WOLF,equipement_electrique|new_tech|semiconducteurs,3,True
+AAOI,laser_photonique|semiconducteurs,2,True
 AEVA,ia|laser_photonique,2,True
 AMBA,ia|semiconducteurs,2,True
 AMD,ia|semiconducteurs,2,True
@@ -120,7 +121,6 @@ CRNC,ia,1,True
 CRUS,semiconducteurs,1,True
 CRWV,ia,1,True
 CTS,gestion_thermique,1,True
-CVU,defense,1,True
 CVV,new_tech,1,True
 CW,defense,1,True
 DCO,defense,1,True
@@ -327,7 +327,6 @@ YMAT,new_tech,1,True
 YSS,espace,1,True
 ZBRA,robotique,1,True
 ZENA,defense,1,True
-AAOI,laser_photonique|semiconducteurs,2,False
 ADN,production_energie,1,False
 AETI,equipement_electrique,1,False
 AMBI,robotique,1,False
@@ -338,6 +337,7 @@ AXT,semiconducteurs,1,False
 BNRG,new_tech,1,False
 BWMN,gestion_thermique,1,False
 CBAK,new_tech,1,False
+CVU,defense,1,False
 EKSO,robotique,1,False
 EMKR,laser_photonique,1,False
 HYZN,production_energie,1,False
