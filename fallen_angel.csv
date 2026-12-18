@@ -1,15 +1,18 @@
 ticker,level,price,mcap_usd,score,setup,dd_from_hi_pct,base_range_pct,vol_growth_pct,dist_resist_pct,resistance,stop_ref,sector
-PERI,strict,11.61,380174765.0,84.9,Squeeze / VCP prêt à casser,63.3,29.6,81.0,1.4,11.78,10.45,Communication Services
-BMBL,strict,6.01,929922380.0,77.5,Squeeze / VCP prêt à casser,61.1,59.9,71.0,0.5,6.04,5.41,Communication Services
-NUS,strict,5.17,253125896.0,48.3,Setup en formation,72.6,34.5,69.0,3.4,5.35,4.65,Consumer Staples
-ESRT,relax,5.46,857496430.0,72.1,Squeeze / VCP prêt à casser,51.0,35.9,102.0,7.3,5.89,4.91,Real Estate
-NGEN,relax,2.08,224380219.0,37.1,Setup en formation,67.0,53.8,67.0,13.3,2.4,1.87,Health Care
-LUNG,relax,3.29,136095828.0,64.6,Fin d'accumulation,77.8,69.3,42.0,4.6,3.45,2.96,Health Care
-CHA,relax,13.48,2651610231.0,78.8,Cup & Handle probable,59.6,42.8,33.0,4.7,14.15,12.13,Consumer Discretionary
-ENOV,relax,28.28,1528335411.0,75.7,Squeeze / VCP prêt à casser,56.5,52.9,25.0,10.7,31.67,25.45,Health Care
-BGS,relax,4.15,339979843.0,57.7,Setup en formation,51.3,55.7,24.0,3.5,4.3,3.74,Consumer Staples
-ONT,relax,21.75,757829408.0,44.9,En base (loin du pivot),56.5,60.0,18.0,14.0,25.3,19.57,Industrials
-MYGN,relax,5.8,516061414.0,69.6,En base (loin du pivot),80.2,69.5,16.0,14.3,6.77,5.22,Health Care
-FNKO,relax,6.97,388037416.0,73.0,Setup en formation,52.4,33.6,11.0,6.8,7.47,6.27,Consumer Discretionary
-VOR,relax,22.11,1503518461.0,63.9,En base (loin du pivot),66.4,53.3,10.0,15.0,26.0,19.9,Health Care
-SGMT,relax,10.35,755739701.0,78.5,Setup en formation,50.0,47.8,9.0,9.6,11.45,9.32,Health Care
+PERI,strict,11.61,380174765.0,83.0,Squeeze / VCP prêt à casser,63.3,29.6,86.0,1.4,11.78,10.45,Communication Services
+NUS,strict,5.18,253125896.0,50.4,Setup en formation,72.6,34.4,72.0,3.2,5.35,4.66,Consumer Staples
+BMBL,strict,6.01,929922380.0,76.5,Squeeze / VCP prêt à casser,61.1,59.9,70.0,0.5,6.04,5.41,Communication Services
+NGEN,strict,2.27,224380219.0,50.8,Squeeze / VCP prêt à casser,64.0,49.3,69.0,5.4,2.4,2.04,Health Care
+ALEC,relax,3.54,491294344.0,60.9,Fin d'accumulation,60.2,61.6,307.0,0.3,3.55,3.19,Health Care
+ESRT,relax,5.56,857496430.0,79.7,Squeeze / VCP prêt à casser,50.1,35.3,86.0,5.6,5.89,5.0,Real Estate
+CBIO,relax,23.88,883704442.0,45.0,En base (loin du pivot),93.2,63.9,75.0,11.7,27.03,21.49,Health Care
+WD,relax,46.93,1587873734.0,66.1,Cup & Handle probable,55.9,50.0,59.0,13.6,54.32,42.24,Financials
+CHA,relax,13.88,2651610231.0,73.6,Cup & Handle probable,58.4,41.6,31.0,1.9,14.15,12.49,Consumer Discretionary
+ENOV,relax,27.61,1528335411.0,69.9,Setup en formation,57.5,54.2,23.0,12.8,31.67,24.85,Health Care
+SABS,relax,3.49,288284259.0,56.4,Momentum en formation,56.1,47.4,22.0,14.8,4.09,3.14,Health Care
+BGS,relax,4.24,339979843.0,62.0,Momentum en formation,50.3,54.5,20.0,1.4,4.3,3.82,Consumer Staples
+ONT,relax,21.68,757829408.0,43.3,En base (loin du pivot),56.6,60.1,16.0,14.3,25.3,19.51,Industrials
+MYGN,relax,5.97,516061414.0,74.2,En base (loin du pivot),79.6,67.5,13.0,11.8,6.77,5.37,Health Care
+FNKO,relax,7.0,388037416.0,73.6,Setup en formation,52.2,33.4,10.0,6.4,7.47,6.3,Consumer Discretionary
+KBR,relax,34.87,4486327213.0,31.3,Setup en formation,50.3,28.7,8.0,14.9,40.97,31.38,Industrials
+VOR,relax,23.0,1503518461.0,70.1,Setup en formation,65.0,51.2,8.0,11.5,26.0,20.7,Health Care
