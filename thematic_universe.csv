@@ -121,6 +121,7 @@ CRNC,ia,1,True
 CRUS,semiconducteurs,1,True
 CRWV,ia,1,True
 CTS,gestion_thermique,1,True
+CVU,defense,1,True
 CVV,new_tech,1,True
 CW,defense,1,True
 DCO,defense,1,True
@@ -180,7 +181,6 @@ IREN,ia,1,True
 IRIX,laser_photonique,1,True
 ISOU,production_energie,1,True
 ISRG,robotique,1,True
-ISSC,defense,1,True
 ITRI,equipement_electrique,1,True
 IVDA,ia,1,True
 KITT,robotique,1,True
@@ -337,11 +337,11 @@ AXT,semiconducteurs,1,False
 BNRG,new_tech,1,False
 BWMN,gestion_thermique,1,False
 CBAK,new_tech,1,False
-CVU,defense,1,False
 EKSO,robotique,1,False
 EMKR,laser_photonique,1,False
 HYZN,production_energie,1,False
 IRBT,robotique,1,False
+ISSC,defense,1,False
 LPSN,ia,1,False
 NFUNF,production_energie,1,False
 POAI,ia,1,False

@@ -1,12 +1,12 @@
 etf,sector,chg_1d,chg_5d,chg_1m,chg_3m,rs_ratio,rs_mom,quadrant
-XLC,Communication Services,2.31,2.44,7.68,-0.92,108.0,4.61,Leading
-XLK,Information Technology,1.29,7.39,2.32,-13.98,97.8,6.12,Improving
-XLRE,Real Estate,0.76,2.24,2.12,4.59,106.7,-0.88,Weakening
-XLI,Industrials,1.64,1.71,1.01,-2.15,102.5,-2.79,Weakening
-XLY,Consumer Discretionary,2.15,2.23,-1.14,5.0,105.0,-3.11,Weakening
-XLU,Utilities,0.5,2.69,-1.41,5.6,104.0,-4.57,Weakening
-XLV,Health Care,0.26,-0.67,-1.61,5.47,102.5,-5.78,Weakening
-XLP,Consumer Staples,1.37,-0.06,-2.14,8.92,104.2,-5.68,Weakening
-XLE,Energy,2.1,1.88,-2.23,-4.06,97.0,-4.49,Lagging
-XLF,Financials,1.4,1.29,-2.5,-1.59,101.5,-2.89,Weakening
-XLB,Materials,1.33,-1.49,-2.67,-1.2,99.5,-7.15,Lagging
+XLC,Communication Services,1.09,5.86,12.14,1.5,108.2,2.12,Leading
+XLK,Information Technology,0.19,10.05,4.92,-14.1,97.5,7.0,Improving
+XLI,Industrials,0.46,2.84,3.34,-2.07,101.6,-2.33,Weakening
+XLRE,Real Estate,-0.81,0.92,2.47,3.39,104.0,-3.79,Weakening
+XLY,Consumer Discretionary,-0.11,1.83,1.43,4.64,103.5,-3.15,Weakening
+XLV,Health Care,0.01,-0.19,0.34,4.81,101.2,-7.6,Weakening
+XLU,Utilities,-0.3,1.64,-0.4,5.7,102.6,-6.15,Weakening
+XLE,Energy,0.83,3.89,-0.56,-1.99,97.0,-4.76,Lagging
+XLF,Financials,0.07,2.4,-1.13,0.27,100.2,-4.57,Weakening
+XLB,Materials,-0.22,-0.51,-1.15,-3.32,98.0,-7.88,Lagging
+XLP,Consumer Staples,-2.11,-2.01,-2.89,5.48,100.7,-9.31,Weakening
