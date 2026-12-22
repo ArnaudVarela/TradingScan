@@ -743,6 +743,7 @@ DFTX,Health Care
 DGICA,Financials
 DGII,Information Technology
 DGXX,Utilities
+DH,Health Care
 DHC,Real Estate
 DHCNI,
 DHT,Energy
@@ -938,6 +939,7 @@ FCF,Financials
 FCN,Industrials
 FCNCN,
 FCNCO,Financials
+FCNCP,Financials
 FCPT,Real Estate
 FDBC,Financials
 FDMT,Health Care
@@ -1448,6 +1450,7 @@ KVHI,Communication Services
 KVYO,Information Technology
 KWM,Communication Services
 KWR,Materials
+KWY,Financials
 KXIN,Consumer Discretionary
 KYIV,Communication Services
 KYN,Financials
@@ -2221,6 +2224,7 @@ RMAX,Real Estate
 RMBI,Financials
 RMIX,Materials
 RMM,Financials
+RMMZ,Financials
 RMNI,Information Technology
 RMR,Real Estate
 RMT,Financials
@@ -2619,6 +2623,7 @@ TTRX,Health Care
 TUSK,Industrials
 TUYA,Information Technology
 TV,Communication Services
+TVGN,Health Care
 TVTX,Health Care
 TWFG,Financials
 TWI,Industrials
