@@ -172,6 +172,7 @@ ANNX,Health Care
 ANRO,Health Care
 ANTX,Health Care
 ANVS,Health Care
+AOMC,Materials
 AOMR,Real Estate
 AORT,Health Care
 AOSL,Information Technology
@@ -1580,6 +1581,7 @@ MB,Consumer Discretionary
 MBC,Consumer Discretionary
 MBI,Financials
 MBIN,Financials
+MBINL,Financials
 MBLY,Consumer Discretionary
 MBNKO,Financials
 MBOT,Health Care
@@ -1964,6 +1966,7 @@ OXM,Consumer Discretionary
 OXSQ,Financials
 OZ,Real Estate
 OZK,Financials
+OZKAP,Financials
 PAAI,Communication Services
 PACB,Health Care
 PACK,Consumer Discretionary
@@ -2746,6 +2749,7 @@ VOR,Health Care
 VOXR,Materials
 VOYG,Industrials
 VPG,Information Technology
+VPV,Financials
 VRA,Consumer Discretionary
 VRDN,Health Care
 VREX,Health Care
@@ -2874,6 +2878,7 @@ XXI,Financials
 XZO,Financials
 YALA,Information Technology
 YARW,Health Care
+YB,Information Technology
 YDDL,Industrials
 YDES,Health Care
 YELP,Communication Services
